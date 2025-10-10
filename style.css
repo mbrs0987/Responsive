@@ -1,0 +1,82 @@
+body{
+	background: lavender;
+	font-family: calibri;
+}
+*{
+	margin: 0px;
+}
+@media only screen and (max-width: 767px){
+	#navbar{
+		display: grid;
+		grid-template-columns: 600px;
+		background: black;
+		padding: 10px;
+		justify-content: center;
+		text-align: center;
+	}
+	#navbar a{
+		text-decoration: none;
+		color: gold;
+		font-weight: bolder;
+		padding: 5px;
+		font-size: 18px;
+	}
+	#navbar a:hover{
+		color: cyan;
+	}
+	h1{
+		text-align: center;
+		color: navy;
+	}
+	.grid-container{
+		display: grid;
+		grid-template-columns: 400px;
+		justify-content: center;
+		grid-row-gap: 20px;
+	}
+	.grid-container img{
+		width: 300px;
+		height: 300px;
+	}
+	video{
+		width: 300px;
+		height: 300px;
+	}
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px){
+	#navbar{
+		text-align: right;
+		background: lightsteelblue;
+		padding: 10px;
+	}
+    #navbar a{
+    	text-decoration: none;
+    	font-size: 20px;
+    	color: darkgreen;
+    	margin-right: 20px;
+    	padding: 5px;
+    	font-weight: bolder;
+    }
+    #navbar a:hover{
+    	color: darkorange;
+    }
+}
+@media only screen and (min-width: 767px){
+	#navbar{
+		background: lightsteelblue;
+		padding: 10px;
+		text-align: center;
+	}
+    #navbar a{
+    	text-decoration: none;
+    	font-size: 20px;
+    	color: darkgreen;
+    	margin-right: 20px;
+    	padding: 5px;
+    	font-weight: bolder;
+    }
+    #navbar a:hover{
+    	color: darkorange;
+    }
+}
